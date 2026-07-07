@@ -44,6 +44,8 @@ portfolio_assests/Harshvardhan_Profile.jpg
 - [AI Python for Beginners](https://learn.deeplearning.ai/accomplishments/01e33b7b-da4a-4501-a645-e0a06b820a5b?usp=sharing)
 - [Azure AI Essentials](https://www.linkedin.com/learning/certificates/74b76a58513940ebae4c5d37bdcc02fd2ead070c8f9ed92ea02bee0150dd80b6?trk=share_certificate)
 - [Career Essentials in Software Development](https://www.linkedin.com/learning/certificates/f55626e039431b3c781838a856e080f1d864bb5d5919eed9d12dc1fc57a6a5c0?trk=share_certificate)
+- [TCS iON Career Edge](portfolio_assests/TCS_iON_Career_Edge_Certificate.pdf)
+- [Project Management](https://www.linkedin.com/learning/certificates/cd354cca32a27b8e03c9b1b1628cd1039204bbc4ced54d619d403d54d94d878e?trk=share_certificate)
 
 ## Local Development
 
@@ -83,7 +85,8 @@ portfolio/
 ├── package.json
 ├── package-lock.json
 └── portfolio_assests/
-    └── Harshvardhan_Profile.jpg
+    ├── Harshvardhan_Profile.jpg
+    └── TCS_iON_Career_Edge_Certificate.pdf
 ```
 
 ## GitHub Pages
