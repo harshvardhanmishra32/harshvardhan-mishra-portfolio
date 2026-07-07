@@ -38,6 +38,13 @@ portfolio_assests/Harshvardhan_Profile.jpg
 - PDF to Audio Book using Python
 - Tic Tac Toe Game using React.js
 
+## Verified Certifications
+
+- [Python Essentials 1](https://www.credly.com/badges/3e76c0fd-634b-4097-8ed1-2a900617a85e/linked_in?t=sx0if4)
+- [AI Python for Beginners](https://learn.deeplearning.ai/accomplishments/01e33b7b-da4a-4501-a645-e0a06b820a5b?usp=sharing)
+- [Azure AI Essentials](https://www.linkedin.com/learning/certificates/74b76a58513940ebae4c5d37bdcc02fd2ead070c8f9ed92ea02bee0150dd80b6?trk=share_certificate)
+- [Career Essentials in Software Development](https://www.linkedin.com/learning/certificates/f55626e039431b3c781838a856e080f1d864bb5d5919eed9d12dc1fc57a6a5c0?trk=share_certificate)
+
 ## Local Development
 
 For a simple static preview without installing dependencies:
