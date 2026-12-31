@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="190" viewBox="0 0 1040 190" role="img" aria-label="AI Compliance Review: Python  /  Presidio  /  FastAPI">
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.6" fill="#1da493"/>
+    </pattern>
+    <clipPath id="edge"><rect width="1040" height="190" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)" fill="#171526">
+    <rect width="1040" height="190" fill="#88e4d3"/>
+    <path d="M545 190 685 0h355v190z" fill="url(#dots)"/>
+    <text x="35" y="46" font-family="Menlo, Consolas, monospace" font-size="21" font-weight="700">02 / DOCUMENT PRIVACY</text>
+    <text x="32" y="112" font-family="Arial, Helvetica, sans-serif" font-size="51" font-weight="700">AI Compliance Review</text>
+    <text x="35" y="158" font-family="Arial, Helvetica, sans-serif" font-size="25">Python  /  Presidio  /  FastAPI</text>
+    <g transform="rotate(7 790 95)">
+      <rect x="705" y="38" width="202" height="132" rx="14" fill="#171526"/>
+      <rect x="695" y="28" width="202" height="132" rx="14" fill="#edfffc" stroke="#171526" stroke-width="4"/>
+      <path d="M718 55h73m-73 25h149m-149 24h113m-113 26h90" stroke="#171526" stroke-width="7"/>
+      <path d="M755 79h68m-104 24h42m45 26h50" stroke="#28bda9" stroke-width="15"/>
+    </g>
+    <path d="M903 42l54 20v34q0 43-54 68-54-25-54-68V62z" fill="#171526" stroke="#171526" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M903 54l43 16v25q0 35-43 57-43-22-43-57V70z" fill="none" stroke="#88e4d3" stroke-width="3"/>
+    <path d="M891 94V83a12 12 0 0 1 24 0v11" fill="none" stroke="#edfffc" stroke-width="6"/>
+    <rect x="883" y="92" width="40" height="28" fill="#edfffc" rx="5"/><circle cx="903" cy="105" r="4" fill="#171526"/>
+    <path d="M981 55l28-28m-27 0h27v27" stroke="#171526" stroke-width="4" fill="none"/>
+  </g>
+</svg>

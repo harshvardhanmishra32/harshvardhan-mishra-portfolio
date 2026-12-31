@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="190" viewBox="0 0 1040 190" role="img" aria-label="AI Detective: Python  /  Ollama  /  Qwen3">
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.6" fill="#d79921"/>
+    </pattern>
+    <clipPath id="edge"><rect width="1040" height="190" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)" fill="#171526">
+    <rect width="1040" height="190" fill="#ffdb80"/>
+    <path d="M545 190 685 0h355v190z" fill="url(#dots)"/>
+    <text x="35" y="46" font-family="Menlo, Consolas, monospace" font-size="21" font-weight="700">04 / LOCAL LLM</text>
+    <text x="32" y="112" font-family="Arial, Helvetica, sans-serif" font-size="61" font-weight="700">AI Detective</text>
+    <text x="35" y="158" font-family="Arial, Helvetica, sans-serif" font-size="25">Python  /  Ollama  /  Qwen3</text>
+    <g transform="rotate(-8 810 96)" stroke="#171526" stroke-width="4" stroke-linejoin="round">
+      <path d="M707 158V36q0-9 9-9h65l16 18h107q9 0 9 9v104z" fill="#171526"/>
+      <rect x="737" y="14" width="150" height="125" rx="4" fill="#fff8dc" transform="rotate(15 812 95)"/>
+      <path d="M772 36l94 25m-99-9 76 20" stroke-width="6"/>
+      <path d="M707 158l18-81q1-7 9-7h196q7 0 5 8l-18 81q-1 7-9 7H715q-10 0-8-8z" fill="#ffb83f"/>
+      <path d="M724 131h192" stroke-dasharray="5 5" stroke-width="2"/>
+      <rect x="740" y="90" width="88" height="27" rx="2" fill="#fff8dc" stroke-width="2"/>
+      <text x="784" y="109" font-size="16" font-weight="700" font-family="monospace" text-anchor="middle" stroke="none">CASE 01</text>
+    </g>
+    <circle cx="920" cy="102" r="52" fill="#171526"/><circle cx="920" cy="102" r="42" fill="#fff8dc"/>
+    <path d="M920 74v28l21 13" fill="none" stroke="#171526" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="920" cy="102" r="5" fill="#df673d"/>
+    <path d="M981 55l28-28m-27 0h27v27" stroke="#171526" stroke-width="4" fill="none"/>
+  </g>
+</svg>

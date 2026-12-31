@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="190" viewBox="0 0 1040 190" role="img" aria-label="HireLens AI: FastAPI  /  Next.js  /  Tesseract OCR">
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.6" fill="#8955df"/>
+    </pattern>
+    <clipPath id="edge"><rect width="1040" height="190" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)" fill="#171526">
+    <rect width="1040" height="190" fill="#c9adff"/>
+    <path d="M545 190 685 0h355v190z" fill="url(#dots)"/>
+    <text x="35" y="46" font-family="Menlo, Consolas, monospace" font-size="21" font-weight="700">01 / RESUME MATCHING</text>
+    <text x="32" y="112" font-family="Arial, Helvetica, sans-serif" font-size="61" font-weight="700">HireLens AI</text>
+    <text x="35" y="158" font-family="Arial, Helvetica, sans-serif" font-size="25">FastAPI  /  Next.js  /  Tesseract OCR</text>
+    <g transform="rotate(-9 788 100)">
+      <rect x="713" y="21" width="150" height="188" rx="10" fill="#171526" stroke="#171526" stroke-width="4"/>
+      <rect x="704" y="13" width="150" height="188" rx="10" fill="#f8f6ff" stroke="#171526" stroke-width="4"/>
+      <circle cx="741" cy="50" r="17" fill="#9964ef"/>
+      <path d="M769 44h62m-62 15h42M725 85h105m-105 18h88m-88 18h100m-100 18h80" fill="none" stroke="#171526" stroke-width="6"/>
+    </g>
+    <path d="M897 116l59 52" stroke="#171526" stroke-width="23" stroke-linecap="round"/>
+    <circle cx="859" cy="85" r="55" fill="#faf6ff" stroke="#171526" stroke-width="9"/>
+    <circle cx="859" cy="85" r="43" fill="#e1d2ff" stroke="#9964ef" stroke-width="2"/>
+    <path d="M836 86l16 15 30-35" fill="none" stroke="#171526" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M981 55l28-28m-27 0h27v27" stroke="#171526" stroke-width="4" fill="none"/>
+  </g>
+</svg>

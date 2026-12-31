@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="190" viewBox="0 0 1040 190" role="img" aria-label="Microsoft: Azure AI Essentials">
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.6" fill="#578ccc"/>
+    </pattern>
+    <clipPath id="edge"><rect width="1040" height="190" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)" fill="#171526">
+    <rect width="1040" height="190" fill="#a2d8ff"/>
+    <path d="M545 190 685 0h355v190z" fill="url(#dots)"/>
+    <text x="35" y="46" font-family="Menlo, Consolas, monospace" font-size="21" font-weight="700">06 / MICROSOFT</text>
+    <text x="32" y="112" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700">Azure AI Essentials</text>
+    <text x="35" y="158" font-family="Arial, Helvetica, sans-serif" font-size="25">AI workloads and machine learning</text>
+    <g stroke="#171526" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M739 134a40 40 0 1 1 10-79 59 59 0 0 1 113 4 41 41 0 1 1 25 75z" fill="#171526"/>
+      <path d="M731 126a40 40 0 1 1 10-79 59 59 0 0 1 113 4 41 41 0 1 1 25 75z" fill="#f6fbff"/>
+      <rect x="761" y="70" width="103" height="77" rx="12" fill="#69adff"/>
+      <path d="M784 148v19m28-19v19m28-19v19M777 125l21-24 16 13 27-27m-14 0h14v14" fill="none" stroke-width="6"/>
+    </g>
+    <path d="M981 55l28-28m-27 0h27v27" stroke="#171526" stroke-width="4" fill="none"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="190" viewBox="0 0 1040 190" role="img" aria-label="Microsoft and LinkedIn: Career Essentials in Software Development">
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.6" fill="#8955df"/>
+    </pattern>
+    <clipPath id="edge"><rect width="1040" height="190" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)" fill="#171526">
+    <rect width="1040" height="190" fill="#c9adff"/>
+    <path d="M545 190 685 0h355v190z" fill="url(#dots)"/>
+    <text x="35" y="46" font-family="Menlo, Consolas, monospace" font-size="21" font-weight="700">07 / MICROSOFT + LINKEDIN</text>
+    <text x="32" y="112" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="700">Software Development</text>
+    <text x="35" y="158" font-family="Arial, Helvetica, sans-serif" font-size="25">Career Essentials in Software Development</text>
+    <g stroke="#171526" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M722 26h175q12 0 12 12v99H710V38q0-12 12-12z" fill="#171526"/>
+      <rect x="723" y="39" width="173" height="86" fill="#fcf7ff"/>
+      <path d="M710 137h199l39 24H671z" fill="#daccff"/>
+      <path d="M671 161h277l-9 9H680z"/>
+      <path d="M788 63l-21 19 21 19m43-38 21 19-21 19m-14-46-16 55" stroke-width="7" fill="none"/>
+      <circle cx="906" cy="59" r="30" fill="#ad81ff"/>
+      <path d="M891 58l11 10 18-20" fill="none" stroke-width="6"/>
+    </g>
+    <path d="M981 55l28-28m-27 0h27v27" stroke="#171526" stroke-width="4" fill="none"/>
+  </g>
+</svg>

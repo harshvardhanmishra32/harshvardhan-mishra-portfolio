@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="190" viewBox="0 0 1040 190" role="img" aria-label="Oracle: Agentic AI Certified Foundations Associate">
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.6" fill="#8955df"/>
+    </pattern>
+    <clipPath id="edge"><rect width="1040" height="190" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)" fill="#171526">
+    <rect width="1040" height="190" fill="#c9adff"/>
+    <path d="M545 190 685 0h355v190z" fill="url(#dots)"/>
+    <text x="35" y="46" font-family="Menlo, Consolas, monospace" font-size="21" font-weight="700">03 / ORACLE</text>
+    <text x="32" y="112" font-family="Arial, Helvetica, sans-serif" font-size="61" font-weight="700">Agentic AI</text>
+    <text x="35" y="158" font-family="Arial, Helvetica, sans-serif" font-size="25">Certified Foundations Associate</text>
+    <g stroke="#171526" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M703 47h60l56 49 65-55h51M704 146h60l55-50 69 53h50" fill="none" stroke-width="6"/>
+      <rect x="672" y="21" width="56" height="51" rx="10" fill="#fffaff"/>
+      <path d="M695 36l-10 10 10 10m11-20 10 10-10 10" fill="none"/>
+      <circle cx="704" cy="146" r="25" fill="#a16aff"/>
+      <circle cx="930" cy="41" r="22" fill="#a16aff"/>
+      <path d="M909 135h51v27q-25 14-51 0z" fill="#fffaff"/>
+      <ellipse cx="934.5" cy="135" rx="25.5" ry="9" fill="#fffaff"/>
+      <g transform="rotate(-8 819 96)">
+        <rect x="763" y="40" width="118" height="118" rx="27" fill="#171526"/>
+        <rect x="757" y="34" width="118" height="118" rx="27" fill="#f9f3ff"/>
+        <path d="M816 54q5 33 39 39-34 6-39 39-5-33-39-39 34-6 39-39z" fill="#a16aff"/>
+      </g>
+    </g>
+    <path d="M981 55l28-28m-27 0h27v27" stroke="#171526" stroke-width="4" fill="none"/>
+  </g>
+</svg>

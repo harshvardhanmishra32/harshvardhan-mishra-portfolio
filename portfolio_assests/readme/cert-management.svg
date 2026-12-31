@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="190" viewBox="0 0 1040 190" role="img" aria-label="Microsoft and LinkedIn: Project Management">
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.6" fill="#d79921"/>
+    </pattern>
+    <clipPath id="edge"><rect width="1040" height="190" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)" fill="#171526">
+    <rect width="1040" height="190" fill="#ffdb80"/>
+    <path d="M545 190 685 0h355v190z" fill="url(#dots)"/>
+    <text x="35" y="46" font-family="Menlo, Consolas, monospace" font-size="21" font-weight="700">09 / MICROSOFT + LINKEDIN</text>
+    <text x="32" y="112" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700">Project Management</text>
+    <text x="35" y="158" font-family="Arial, Helvetica, sans-serif" font-size="25">Planning, coordination and delivery</text>
+    <g stroke="#171526" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="rotate(-5 815 96)">
+        <rect x="709" y="36" width="221" height="131" rx="13"/>
+        <rect x="702" y="29" width="221" height="131" rx="13" fill="#fffae9"/>
+        <path d="M740 17v23m145-23v23M702 57h221" stroke-width="7"/>
+        <path d="M757 59v99m55-99v99m55-99v99" stroke-width="2" stroke-dasharray="5 5"/>
+        <rect x="717" y="71" width="88" height="18" rx="7" fill="#ffb83f"/>
+        <rect x="769" y="100" width="79" height="18" rx="7" fill="#ffb83f"/>
+        <rect x="827" y="129" width="78" height="18" rx="7" fill="#ffb83f"/>
+      </g>
+      <circle cx="921" cy="118" r="37" fill="#171526"/>
+      <path d="M902 118l13 14 25-29" fill="none" stroke="#ffdb80" stroke-width="8"/>
+    </g>
+    <path d="M981 55l28-28m-27 0h27v27" stroke="#171526" stroke-width="4" fill="none"/>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="190" viewBox="0 0 1040 190" role="img" aria-label="OpenAI: Apply AI at Work Pathway Completion">
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.6" fill="#23a995"/>
+    </pattern>
+    <clipPath id="edge"><rect width="1040" height="190" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)" fill="#171526">
+    <rect width="1040" height="190" fill="#88e4d3"/>
+    <path d="M545 190 685 0h355v190z" fill="url(#dots)"/>
+    <text x="35" y="46" font-family="Menlo, Consolas, monospace" font-size="21" font-weight="700">01 / OPENAI</text>
+    <text x="32" y="112" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="700">Apply AI at Work</text>
+    <text x="35" y="158" font-family="Arial, Helvetica, sans-serif" font-size="25">Pathway Completion</text>
+    <g stroke="#171526" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="rotate(-7 790 100)">
+        <path d="M762 66V42q0-11 12-11h56q12 0 12 11v24" fill="none" stroke-width="10"/>
+        <rect x="699" y="56" width="206" height="111" rx="15" fill="#171526"/>
+        <rect x="692" y="49" width="206" height="111" rx="15" fill="#f3fffa"/>
+        <path d="M692 64q0-15 15-15h176q15 0 15 15v24l-101 26-105-26z" fill="#43c9b0"/>
+        <rect x="780" y="94" width="29" height="28" rx="5" fill="#fffdf2"/>
+      </g>
+      <path d="M894 14q7 46 53 53-46 7-53 53-7-46-53-53 46-7 53-53z" fill="#fffdf2"/>
+      <path d="M948 108q3 18 21 21-18 3-21 21-3-18-21-21 18-3 21-21z" fill="#171526"/>
+    </g>
+    <path d="M981 55l28-28m-27 0h27v27" stroke="#171526" stroke-width="4" fill="none"/>
+  </g>
+</svg>
