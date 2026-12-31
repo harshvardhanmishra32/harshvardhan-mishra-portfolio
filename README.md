@@ -29,17 +29,21 @@ portfolio_assests/Harshvardhan_Profile.jpg
 
 ## Featured Projects
 
+- [HireLens AI](https://github.com/harshvardhanmishra32/HireLens_AI)
+- [AI Compliance Review](https://github.com/harshvardhanmishra32/ai-compliance-review)
+- [AI Detective: Solve the Mystery](https://github.com/harshvardhanmishra32/ai-detective-solve-the-mystery)
+- [Lark Copilot](https://github.com/harshvardhanmishra32/lark-copilot)
 - DevScope AI
 - AI Interview Preparation Platform
 - Face Recognition Attendance System
 - AI Travel Operations Platform
 - Tech Shiksha Learning App
-- Hotel Management System
-- PDF to Audio Book using Python
-- Tic Tac Toe Game using React.js
 
-## Verified Certifications
+## Certifications
 
+- [Apply AI at Work Pathway Completion](https://oaiacademy.credential.net/da4b614c-e4b2-4387-8704-a0dcd40983a3#acc.xWew7Spi) - OpenAI
+- [Claude Academy: Building effective human-agent teams (beta)](https://academy.claude.com/verify/7186cc367aab70ae6de96c580435e9ab) - Anthropic
+- [Agentic AI Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=BBA4C05F73978077AEED2758C60AF7F108DD3528322136AA7AD42700877E39B9) - Oracle
 - [Python Essentials 1](https://www.credly.com/badges/3e76c0fd-634b-4097-8ed1-2a900617a85e/linked_in?t=sx0if4)
 - [AI Python for Beginners](https://learn.deeplearning.ai/accomplishments/01e33b7b-da4a-4501-a645-e0a06b820a5b?usp=sharing)
 - [Azure AI Essentials](https://www.linkedin.com/learning/certificates/74b76a58513940ebae4c5d37bdcc02fd2ead070c8f9ed92ea02bee0150dd80b6?trk=share_certificate)
@@ -60,13 +64,13 @@ For the Vercel serverless contact function:
 ```bash
 npm i -g vercel
 echo "RESEND_API_KEY=your_resend_key" > .env
-echo "RECEIVER_EMAIL=harshvardhanmishra31@gmail.com" >> .env
 vercel dev
 ```
 
 ## Contact
 
-- Email: harshvardhanmishra31@gmail.com
+- Primary email (including contact form): harshvardhanmishra426@gmail.com
+- Secondary email: harshvardhanmishra31@gmail.com
 - Phone: 8871538541
 - GitHub: https://github.com/harshvardhanmishra32
 - LinkedIn: https://www.linkedin.com/in/harshvardhan-mishra-2b0b89287

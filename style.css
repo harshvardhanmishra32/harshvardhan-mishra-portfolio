@@ -594,7 +594,8 @@ body {
     filter: drop-shadow(0 0 5px var(--accent-purple));
 }
 
-.skill-card i {
+.skill-card i,
+.skill-card img {
     font-size: 3rem;
     margin-bottom: 15px;
     transition: all 0.3s ease;
@@ -602,15 +603,26 @@ body {
     position: relative;
 }
 
-.skill-card:hover i {
+.skill-card img {
+    width: 1.4em;
+    height: 1em;
+    object-fit: cover;
+    filter: invert(1);
+}
+
+.skill-card:hover i,
+.skill-card:hover img {
     transform: scale(1.15);
+}
+
+.skill-card:hover i {
     filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.6));
 }
 
 .skill-card span {
     font-size: 0.95rem;
     font-weight: 500;
-    letter-spacing: 0.5px;
+    letter-spacing: 0;
     opacity: 0.8;
     transition: all 0.3s;
     z-index: 2;
@@ -637,7 +649,8 @@ body {
         padding: 15px;
     }
 
-    .skill-card i {
+    .skill-card i,
+    .skill-card img {
         font-size: 2.2rem;
     }
 
@@ -647,6 +660,16 @@ body {
 }
 
 @media (max-width: 480px) {
+    .section-title,
+    .footer .footer-logo {
+        font-size: 1.65rem;
+        overflow-wrap: anywhere;
+    }
+
+    .main-title {
+        font-size: 2.2rem;
+    }
+
     .skill-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 12px;
@@ -657,7 +680,8 @@ body {
         padding: 12px;
     }
 
-    .skill-card i {
+    .skill-card i,
+    .skill-card img {
         font-size: 2rem;
     }
 
@@ -679,6 +703,10 @@ body {
     position: relative;
     max-width: 1000px;
     margin: 0 auto;
+}
+
+#experience {
+    overflow-x: clip;
 }
 
 
@@ -723,13 +751,8 @@ body {
 
 .timeline-item {
     padding: 120px 0;
-
-    padding: 120px 0;
     position: relative;
     width: 50%;
-    opacity: 0;
-    transform: translateY(50px);
-    transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 
@@ -786,7 +809,14 @@ body {
     color: #d1d5db;
     font-size: 1.05rem;
     line-height: 1.7;
-    margin-bottom: 25px;
+    text-align: left;
+}
+
+.timeline-content .project-tag {
+    max-width: 100%;
+    letter-spacing: 0;
+    margin-bottom: 16px;
+    overflow-wrap: anywhere;
 }
 
 .project-tag {
@@ -815,20 +845,23 @@ body {
 }
 
 .company-logo {
-    width: 80px;
-    height: 80px;
-    object-fit: contain;
+    width: 96px;
+    height: 96px;
+    object-fit: cover;
     border-radius: 16px;
     margin-bottom: 20px;
-    transition: all 0.5s ease;
-    border: 2px solid rgba(255, 255, 255, 0.1);
+    transition: transform 0.3s ease;
     background-color: #fff;
-    padding: 1px;
+}
+
+.company-logo.springer-capital {
+    width: min(100%, 200px);
+    height: 50px;
+    border-radius: 8px;
 }
 
 .timeline-content:hover .company-logo {
-    transform: scale(1.1) rotate(5deg);
-    border-color: rgba(168, 85, 247, 0.4);
+    transform: scale(1.05);
     box-shadow: 0 0 20px rgba(168, 85, 247, 0.3);
 }
 
@@ -954,15 +987,11 @@ body {
     .timeline-item.left,
     .timeline-item.right {
         left: 0;
+        padding: 75px 0 10px 46px;
         text-align: left;
         transform: none;
 
     }
-
-    .timeline-item {
-        transform: translateY(30px);
-    }
-
 
     .timeline-item.left .timeline-dot,
     .timeline-item.right .timeline-dot {
@@ -1034,6 +1063,20 @@ body {
     text-align: right;
 }
 
+.timeline-date small {
+    display: block;
+    font: 500 1rem Inter, sans-serif;
+}
+
+@media (max-width: 768px) {
+    .timeline-item .timeline-date {
+        position: static;
+        width: auto;
+        margin-top: 12px;
+        font-size: 1.1rem;
+    }
+}
+
 @media (max-width: 768px) {
     .glass-card {
         padding: 30px 20px;
@@ -1097,6 +1140,18 @@ body {
 .experience-card>* {
     position: relative;
     z-index: 1;
+}
+
+#projects .project-tag {
+    align-self: flex-start;
+    max-width: 100%;
+}
+
+@media (max-width: 480px) {
+    .experience-card {
+        padding: 24px;
+        overflow-wrap: anywhere;
+    }
 }
 
 .experience-card:hover {
@@ -1512,15 +1567,33 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    background:
-        radial-gradient(circle at 35% 25%, rgba(255, 255, 255, 0.16), transparent 26%),
-        linear-gradient(135deg, rgba(168, 85, 247, 0.2), rgba(20, 184, 166, 0.12));
+    gap: 16px;
+    background: #fafafa;
+    aspect-ratio: auto;
+    height: 124px;
 }
 
-.cert-badge-wrapper i {
-    color: #fff;
-    font-size: 3.2rem;
-    text-shadow: 0 0 28px rgba(168, 85, 247, 0.75);
+.cert-badge-wrapper img {
+    width: min(62%, 180px);
+    height: 52px;
+    object-fit: contain;
+}
+
+.cert-badge-wrapper .issuer-oracle {
+    height: 180px;
+}
+
+.cert-badge-wrapper .issuer-cisco {
+    height: 100px;
+    filter: invert(44%) sepia(82%) saturate(1436%) hue-rotate(165deg);
+}
+
+.cert-badge-wrapper .issuer-tcs-ion {
+    width: 96px;
+}
+
+.cert-badge-wrapper .issuer-linkedin {
+    width: 36px;
 }
 
 .cert-item:hover .cert-img-wrapper img {
@@ -1552,6 +1625,12 @@ body {
     flex-direction: column;
     justify-content: center;
     border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.cert-issuer {
+    color: var(--accent-purple);
+    font-weight: 700;
+    margin-bottom: 8px;
 }
 
 .cert-info h3 {
@@ -1970,6 +2049,7 @@ body {
 }
 
 .direct-contact {
+    overflow-wrap: anywhere;
     color: #d1d5db;
     font-size: 1rem;
     text-align: center;
