@@ -1,5 +1,19 @@
 const https = require('https');
 
+function escapeHtml(text) {
+  return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+function isSingleEmail(email) {
+  const [local, domain, extra] = email.split('@');
+  if (email.length > 254 || !local || local.length > 64 || !domain || extra !== undefined) return false;
+
+  const labels = domain.split('.');
+  return local.split('.').every(part => /^[a-z0-9!#$%&'*+/=?^_`{|}~-]+$/i.test(part))
+    && labels.length > 1
+    && labels.every(label => /^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/i.test(label));
+}
+
 module.exports = async function handler(req, res) {
   if (req.method !== 'POST') {
     return res.status(405).json({ message: 'Method Not Allowed' });
@@ -15,17 +29,25 @@ module.exports = async function handler(req, res) {
   }
 
   try {
-    const { name, email, message } = req.body;
+    const { name, email, message } = req.body || {};
+    if (typeof name !== 'string' || /[\r\n]/.test(name) || typeof message !== 'string') {
+      return res.status(400).json({ message: 'Invalid contact form submission.' });
+    }
+    if (typeof email !== 'string' || /[\r\n]/.test(email) || !isSingleEmail(email.trim())) {
+      return res.status(400).json({ message: 'Enter a single valid email address.' });
+    }
+    const replyTo = email.trim();
 
     const payload = JSON.stringify({
       from: 'Portfolio Contact <onboarding@resend.dev>',
       to: receiverEmail,
+      reply_to: replyTo,
       subject: `New Portfolio Message from ${name}`,
       html: `
         <h3>New Contact Form Submission</h3>
-        <p><strong>Name:</strong> ${name}</p>
-        <p><strong>Email:</strong> ${email}</p>
-        <p><strong>Message:</strong><br/>${message.replace(/\n/g, '<br/>')}</p>
+        <p><strong>Name:</strong> ${escapeHtml(name)}</p>
+        <p><strong>Email:</strong> ${escapeHtml(replyTo)}</p>
+        <p><strong>Message:</strong><br/>${escapeHtml(message).replace(/\n/g, '<br/>')}</p>
       `
     });
 
